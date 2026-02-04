@@ -1,0 +1,105 @@
+/* Базові стилі */
+* { box-sizing: border-box; }
+body { font-family: sans-serif; margin: 0; background: #f4f4f4; }
+
+/* Фільтрація без JS */
+.filter-section input[type="radio"] { display: none; }
+.filter-section label {
+    padding: 10px 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    display: inline-block;
+}
+
+#cakes:checked ~ .gallery-grid .card:not(.category-cakes),
+#pastries:checked ~ .gallery-grid .card:not(.category-pastries),
+#cookies:checked ~ .gallery-grid .card:not(.category-cookies) {
+    display: none;
+}
+
+#cakes:checked ~ .filter-section label[for="cakes"],
+#pastries:checked ~ .filter-section label[for="pastries"],
+#cookies:checked ~ .filter-section label[for="cookies"],
+#all:checked ~ .filter-section label[for="all"] {
+    background: #ff5b2d;
+    color: white;
+}
+
+/* --- МОБІЛЬНІ (375px - 730px) --- */
+@media (min-width: 375px) and (max-width: 729px) {
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Одна колонка */
+        gap: 20px;
+        padding: 15px;
+    }
+    .main-footer { text-align: center; padding: 20px; background: #333; color: #fff; }
+    .footer-info { display: none; } /* Спрощений футер */
+}
+
+/* --- ПЛАНШЕТИ (730px - 1200px) --- */
+@media (min-width: 730px) and (max-width: 1200px) {
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Дві колонки */
+        gap: 25px;
+        padding: 30px;
+    }
+    .main-footer { display: flex; justify-content: space-around; padding: 30px; background: #eee; }
+}
+
+/* --- ДЕСКТОП (> 1200px) --- */
+@media (min-width: 1201px) {
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); /* Чотири в ряд */
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 50px 0;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        height: 100%; /* Однакова висота карток */
+        border: 1px solid #eee;
+    }
+
+    .img-container {
+        height: 200px;
+        display: flex;
+        align-items: flex-start; /* Вирівнювання по верхньому краю */
+        overflow: hidden;
+    }
+
+    .img-container img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Лінія на одному рівні */
+    .card-content hr {
+        margin-top: auto; 
+        margin-bottom: 10px;
+        border: 0;
+        border-top: 2px solid #ff5b2d;
+        width: 50px;
+    }
+
+    .main-footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        padding: 40px;
+        background: #222;
+        color: white;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кулінарна Книга - Адаптив</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Задоволення від кожного шматочка</h1>
+    <div class="filter-section">
+        <input type="radio" name="category" id="all" checked>
+        <label for="all">Всі</label>
+        
+        <input type="radio" name="category" id="cakes">
+        <label for="cakes">Торти</label>
+        
+        <input type="radio" name="category" id="pastries">
+        <label for="pastries">Тістечка</label>
+        
+        <input type="radio" name="category" id="cookies">
+        <label for="cookies">Печиво</label>
+
+        <div class="calories-mock">
+            <span>Калорійність: </span>
+            <input type="range" min="100" max="1000">
+        </div>
+    </div>
+</header>
+
+<main class="gallery-grid">
+    <article class="card category-cakes">
+        <div class="img-container">
+            <img src="https://i.ibb.co/L6S9zD3/cake1.jpg" alt="Торт">
+        </div>
+        <div class="card-content">
+            <h3>Морквяний кекс</h3>
+            <hr>
+            <p>Ніжний десерт з горіхами та прянощами.</p>
+        </div>
+    </article>
+
+    <article class="card category-pastries">
+        <div class="img-container">
+            <img src="https://i.ibb.co/m0X07vG/cake2.jpg" alt="Тістечко">
+        </div>
+        <div class="card-content">
+            <h3>Ягідний тарт</h3>
+            <hr>
+            <p>Свіжі ягоди на пісочній основі.</p>
+        </div>
+    </article>
+
+    <article class="card category-cookies">
+        <div class="img-container">
+            <img src="https://i.ibb.co/M9zqP8P/cake3.jpg" alt="Печиво">
+        </div>
+        <div class="card-content">
+            <h3>Шоколадне печиво</h3>
+            <hr>
+            <p>Зі шматочками справжнього бельгійського шоколаду.</p>
+        </div>
+    </article>
+
+    <article class="card category-cakes">
+        <div class="img-container">
+            <img src="https://i.ibb.co/pP6xyXG/cake4.jpg" alt="Торт">
+        </div>
+        <div class="card-content">
+            <h3>Фісташковий мус</h3>
+            <hr>
+            <p>Легка текстура та насичений смак.</p>
+        </div>
+    </article>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <p>&copy; 2024 Кулінарний Записник</p>
+        <div class="footer-info">Контакти: info@recipes.ua</div>
+    </div>
+</footer>
+
+</body>
+</html>
